@@ -26,11 +26,9 @@ I design, build, and harden scalable production infrastructure across Kubernetes
 #### Latest Articles on [ufkunkaraman.com](https://ufkunkaraman.com/posts)
 
 <!-- BLOG-POST-LIST:START -->
-
 - [Monitoring Java &amp; Tomcat APM Metrics in Prometheus with Glowroot Exporter](https://ufkunkaraman.com/posts/java-apm-monitoring-glowroot-exporter-prometheus/)
 - [Shift-Left DevSecOps in CI/CD: SonarQube, Trivy SBOM, and HashiCorp Vault](https://ufkunkaraman.com/posts/shift-left-devsecops-sonarqube-trivy-vault/)
 - [Migrating from MinIO to RustFS: On-Prem S3 Object Storage Guide](https://ufkunkaraman.com/posts/migrating-from-minio-to-rustfs/)
 - [Kubernetes Autoscale with KEDA](https://ufkunkaraman.com/posts/kubernetes-autoscale-with-keda/)
 - [Kubernetes Monitoring Stack](https://ufkunkaraman.com/posts/kubernetes-monitoring-stack/)
-
 <!-- BLOG-POST-LIST:END -->
